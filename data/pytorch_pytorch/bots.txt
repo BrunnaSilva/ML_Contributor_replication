@@ -1,5 +1,0 @@
-pytorchmergebot
-docusaurus-bot
-onnxbot
-dependabot[bot]
-facebook-github-bot
